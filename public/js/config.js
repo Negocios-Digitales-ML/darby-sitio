@@ -9,7 +9,7 @@ export const CONFIG = {
   dominio: '',
 
   // WhatsApp con lada de país y sin espacios ni signos: 52 + 10 dígitos.
-  whatsapp: '[52XXXXXXXXXX]',
+  whatsapp: '524183349131',
   mensajeWhatsApp: 'Hola, quiero información de las invitaciones digitales.',
   horario: 'Lunes a sábado, de 9:00 a 20:00',
 

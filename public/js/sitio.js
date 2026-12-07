@@ -35,7 +35,7 @@ function aplicarConfig() {
   const valores = {
     ...CONFIG,
     titularVisible: listo(CONFIG.transferencia.titular) ? CONFIG.transferencia.titular : CONFIG.responsable,
-    whatsappVisible: listo(CONFIG.whatsapp) ? numero.replace(/^52(\d{2})(\d{4})(\d{4})$/, '$1 $2 $3') : '',
+    whatsappVisible: listo(CONFIG.whatsapp) ? numero.replace(/^52(\d{3})(\d{3})(\d{4})$/, '$1 $2 $3') : '',
   };
   $$('[data-config]').forEach((el) => {
     const v = valores[el.dataset.config];
