@@ -1,7 +1,7 @@
 // Crea una preferencia de Checkout Pro en Mercado Pago y regresa la URL de pago.
 // Variables de entorno en Netlify (Site configuration > Environment variables):
 //   MP_ACCESS_TOKEN  Access Token de Mercado Pago (de prueba primero: empieza con TEST- o APP_USR- de un usuario de prueba)
-//   SITIO_URL        opcional, por ejemplo https://darby.mx (si no, se usa la URL del sitio en Netlify)
+//   SITIO_URL        opcional, por ejemplo https://darbyinvita.com (si no, se usa la URL del sitio en Netlify)
 import { PAQUETES, calcularTotal } from '../../public/js/catalogo.js';
 
 const json = (datos, status = 200) =>

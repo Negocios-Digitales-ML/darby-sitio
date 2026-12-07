@@ -17,14 +17,14 @@ function activarWhatsApp(raiz = document) {
   });
 }
 
-// Cambia "darby.mx" en los textos por el dominio configurado.
+// Cambia "darbyinvita.com" en los textos por el dominio configurado.
 function aplicarDominio() {
   const d = dominio();
-  if (d === 'darby.mx') return;
+  if (d === 'darbyinvita.com') return;
   const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (w.nextNode()) {
-    if (w.currentNode.nodeValue.includes('darby.mx')) {
-      w.currentNode.nodeValue = w.currentNode.nodeValue.replaceAll('darby.mx', d);
+    if (w.currentNode.nodeValue.includes('darbyinvita.com')) {
+      w.currentNode.nodeValue = w.currentNode.nodeValue.replaceAll('darbyinvita.com', d);
     }
   }
 }

@@ -5,8 +5,8 @@ export const CONFIG = {
   marca: 'Darby',
 
   // Tu dominio cuando lo compres, sin https:// (por ejemplo 'darby.com.mx').
-  // Mientras esté vacío, los ejemplos de la página dicen darby.mx.
-  dominio: '',
+  // Mientras esté vacío, los ejemplos de la página dicen darbyinvita.com.
+  dominio: 'darbyinvita.com',
 
   // WhatsApp con lada de país y sin espacios ni signos: 52 + 10 dígitos.
   whatsapp: '524183349131',
@@ -56,5 +56,5 @@ export function enlaceWhatsApp(texto = CONFIG.mensajeWhatsApp) {
 
 // Dominio que se muestra en los textos y ejemplos de la página.
 export function dominio() {
-  return CONFIG.dominio || 'darby.mx';
+  return CONFIG.dominio || 'darbyinvita.com';
 }
