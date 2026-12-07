@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Haz tu pedido · Darby</title>
+<title>Haz tu pedido · Darby Invita</title>
 <meta name="description" content="Cuéntanos de tu evento, elige tu diseño y aparta tu invitación digital con 50%.">
-<meta name="theme-color" content="#5b1a2e">
+<meta name="theme-color" content="#1d2654">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/img/icono.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gloock&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/sitio.css">
 <link rel="stylesheet" href="/css/pedido.css">
 <script type="module" src="/js/sitio.js"></script>
@@ -20,7 +20,7 @@
 
 <header class="encabezado">
   <div class="contenedor">
-    <a class="marca" href="/" aria-label="Darby, inicio">Darby<span>.</span></a>
+    <a class="marca" href="/" aria-label="Darby Invita, inicio"><span class="marca-timbre" aria-hidden="true">d</span><span class="marca-nombre">darby<small>invita</small></span></a>
     <nav class="menu" aria-label="Principal">
       <a href="/#disenos">Diseños</a>
       <a href="/#paquetes">Paquetes</a>
@@ -192,7 +192,7 @@
             <select name="origen">
               <option value="">Elige uno</option>
               <option>Instagram</option><option>Facebook</option><option>TikTok</option><option>Google</option>
-              <option>Me recomendaron</option><option>Vi una invitación de Darby</option><option>Infinity Films</option><option>Otro</option>
+              <option>Me recomendaron</option><option>Vi una invitación de Darby Invita</option><option>Infinity Films</option><option>Otro</option>
             </select>
           </label>
           <div class="campo ancho factura" id="factura-bloque" hidden>
@@ -246,8 +246,8 @@
       <p class="error" id="error" role="alert" hidden></p>
       <div class="navegacion">
         <button type="button" class="btn btn-borde" id="atras" hidden>Atrás</button>
-        <button type="button" class="btn btn-vino" id="siguiente">Continuar</button>
-        <button type="submit" class="btn btn-vino" id="enviar" hidden>Pagar</button>
+        <button type="button" class="btn btn-rosa" id="siguiente">Continuar</button>
+        <button type="submit" class="btn btn-rosa" id="enviar" hidden>Pagar</button>
       </div>
     </div>
 
@@ -271,7 +271,7 @@
   <!-- Barra fija en celular con el total -->
   <div class="barra-total" id="barra-total" aria-hidden="true">
     <div><small id="bt-etq">Total</small><b id="bt-monto">$0</b></div>
-    <button type="button" class="btn btn-vino" id="bt-siguiente">Continuar</button>
+    <button type="button" class="btn btn-rosa" id="bt-siguiente">Continuar</button>
   </div>
 
   <!-- Comprobante al elegir transferencia -->
@@ -299,7 +299,7 @@
 
       <div class="alerta">
         <svg aria-hidden="true"><use href="/img/iconos.svg#escudo"/></svg>
-        <p>Transfiere solo a la cuenta a nombre de <b data-config="titularVisible">nuestro responsable</b>. Darby nunca te pedirá depositar a otra persona ni cambiar de cuenta por mensaje.</p>
+        <p>Transfiere solo a la cuenta a nombre de <b data-config="titularVisible">nuestro responsable</b>. Darby Invita nunca te pedirá depositar a otra persona ni cambiar de cuenta por mensaje.</p>
       </div>
 
       <h3>Resumen</h3>
@@ -333,15 +333,16 @@
 <footer class="pie">
   <div class="contenedor">
     <div>
-      <a class="marca" href="/">Darby<span>.</span></a>
-      <p class="pie-respaldo">Invitaciones digitales by <span data-config="respaldo">Infinity Films</span></p>
+      <a class="marca" href="/" aria-label="Darby Invita, inicio"><span class="marca-timbre" aria-hidden="true">d</span><span class="marca-nombre">darby<small>invita</small></span></a>
+      <p class="pie-respaldo">Invitaciones digitales por <span data-config="respaldo">Infinity Films</span>. Hecho en México.</p>
     </div>
     <nav aria-label="Pie de página">
+      <a href="/pedido/">Hacer pedido</a>
       <a href="/terminos/">Términos</a>
       <a href="/privacidad/">Aviso de privacidad</a>
       <a href="#" data-wa>WhatsApp</a>
     </nav>
-    <p>© <span data-anio></span> Darby. Hecho en México.</p>
+    <p class="pie-derechos">© <span data-anio></span> Darby Invita</p>
   </div>
 </footer>
 </body>

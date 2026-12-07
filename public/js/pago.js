@@ -34,7 +34,7 @@ const textos = {
 };
 const t = textos[estado === 'approved' ? 'aprobado' : estado === 'rejected' || estado === 'failure' ? 'rechazado' : estado] || textos.pendiente;
 
-document.title = `${t.titulo} · Darby`;
+document.title = `${t.titulo} · Darby Invita`;
 $('#resultado').classList.add(estado);
 $('#r-ico use').setAttribute('href', `/img/iconos.svg#${t.ico}`);
 $('#r-titulo').textContent = t.titulo;

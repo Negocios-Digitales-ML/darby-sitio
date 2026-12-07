@@ -1,4 +1,4 @@
-# Darby · sitio de ventas
+# Darby Invita · sitio de ventas (darbyinvita.com)
 
 Sitio estático en Netlify con dos funciones para Mercado Pago. Sin costo mensual: Netlify gratis,
 Netlify Forms gratis (100 pedidos al mes) y Mercado Pago cobra solo su comisión por venta.
@@ -13,7 +13,8 @@ public/                       todo lo que se publica
   pago/                       página a la que regresa Mercado Pago (aprobado, pendiente, rechazado)
   terminos/, privacidad/      textos legales (llenar lo que está entre [ ])
   404.html                    "esta dirección no existe"
-  anayluis/                   invitación de ejemplo  ->  tudominio.com/anayluis
+  anayluis/, sofiaxv/, bautizoemi/   invitaciones de ejemplo (boda, XV, bautizo)
+  inv/                        motor de invitaciones (inv.js, inv.css, qrcode.js)
   js/config.js                WhatsApp, datos de transferencia, dominio  <- EDITA ESTO
   js/catalogo.js              paquetes, extras y precios                <- y esto si cambias precios
 netlify/functions/
@@ -28,7 +29,7 @@ netlify/functions/
 2. Publica (ver abajo). Listo: queda en `tudominio.com/miguelyarely`.
 
 Reglas del nombre de carpeta: minúsculas, números y guiones, sin espacios ni acentos.
-No uses `pedido`, `pago`, `terminos`, `privacidad`, `css`, `js` ni `img`.
+No uses `pedido`, `pago`, `terminos`, `privacidad`, `css`, `js`, `img` ni `inv`.
 
 **Pega esta línea como primera línea dentro de `<head>` de cada invitación** (justo después de
 `<meta charset>`). Hace que `/miguelyarely` se abra como `/miguelyarely/` y así cargan sus fotos,
@@ -39,6 +40,17 @@ estilos y música con rutas relativas:
 ```
 
 No subas la carpeta `wallet/` de una invitación: tiene scripts de servidor que no deben ser públicos.
+
+## Invitación nueva con el motor (lo más rápido)
+
+1. Copia la carpeta `public/anayluis/` (boda), `public/sofiaxv/` (XV) o `public/bautizoemi/` (bautizo) con el nuevo nombre.
+2. En su `index.html` cambia los colores y letras del `<style>` y los datos del bloque `<script id="datos">`:
+   nombres, fecha (con su zona, por ejemplo `-06:00`), lugares, itinerario, padrinos, regalos, hospedaje, etc.
+   Una sección se quita borrando su dato. `"rsvp": { "whatsapp": "52XXXXXXXXXX" }` es el número que recibe las confirmaciones.
+3. Fotos: pon los archivos en `img/` de esa carpeta y en `galeria` usa `{ "foto": "img/foto1.webp", "texto": "..." }`.
+4. Canción: pon `audio/cancion.mp3` y agrega `"audio": "audio/cancion.mp3"` (si no, suena la cajita de música del motor).
+5. Enlace por familia (Deluxe): `tudominio.com/anayluis/?invitado=Familia%20Pérez&pases=4&mesa=7`.
+   `"wallet": true` muestra el botón del pase de entrada con su código QR.
 
 ## Cómo publicar (recomendado: GitHub + Netlify)
 
