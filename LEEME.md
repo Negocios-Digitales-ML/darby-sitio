@@ -68,7 +68,7 @@ En Forms > Form notifications agrega tu correo para que te llegue cada uno.
 2. Copia el **Access Token de prueba** (empieza con `TEST-`).
 3. Netlify > Site configuration > Environment variables > agrega:
    - `MP_ACCESS_TOKEN` = el Access Token
-   - `SITIO_URL` = `https://tu-sitio.netlify.app` (o tu dominio cuando lo tengas)
+   - `SITIO_URL` = `https://tu-sitio.netlify.app` (cuando el dominio ya funcione: `https://darbyinvita.com`)
 4. Webhooks: en tu aplicación de Mercado Pago > Webhooks, URL
    `https://tu-sitio.netlify.app/.netlify/functions/mp-webhook`, evento **Pagos**. Copia la
    "clave secreta" y agrégala en Netlify como `MP_WEBHOOK_SECRET`.
@@ -80,5 +80,5 @@ Nunca pongas el Access Token en los archivos del sitio: solo en las variables de
 ## Dominio propio
 
 Cuando compres el dominio: Netlify > Domain management > Add a domain, sigue los pasos de DNS,
-pon el dominio en `public/js/config.js` (`dominio: 'darby.mx'`) y en `SITIO_URL`.
+pon el dominio en `public/js/config.js` (`dominio: 'darbyinvita.com'`) y en `SITIO_URL`.
 Las invitaciones quedan automáticamente en `tudominio.com/nombre`.
