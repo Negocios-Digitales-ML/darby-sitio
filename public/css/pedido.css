@@ -225,3 +225,4 @@
 .r-resumen { text-align: left; margin: 32px 0 0; }
 .r-resumen div { grid-template-columns: 110px 1fr; }
 @media (max-width: 520px) { .r-resumen div, .comprobante .revision div { grid-template-columns: 1fr; gap: 2px; } }
+.op-nom, .rm-nom { font-style: italic; }

@@ -2,7 +2,7 @@
 // Mientras un dato siga entre corchetes, la página lo oculta en lugar de mostrarlo.
 
 export const CONFIG = {
-  marca: 'Darby',
+  marca: 'Darby Invita',
 
   // Tu dominio cuando lo compres, sin https:// (por ejemplo 'darby.com.mx').
   // Mientras esté vacío, los ejemplos de la página dicen darbyinvita.com.
